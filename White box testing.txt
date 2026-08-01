@@ -1,0 +1,89 @@
+1.Advantages of White Box Testing:
+
+Thorough Testing: White box testing is thorough as the entire code and structures are tested.
+
+Code Optimization: It results in the optimization of code removing errors and helps in removing extra lines of code.
+
+Early Detection of Defects: It can start at an earlier stage as it doesn't require any interface as in the case of black box testing.
+
+Integration with SDLC: White box testing can be easily started in Software Development Life Cycle.
+
+Detection of Complex Defects: Testers can identify defects that cannot be detected through other testing techniques.
+
+Comprehensive Test Cases: Testers can create more comprehensive and effective test cases that cover all
+code paths.
+
+
+Disadvantages of White Box Testing:
+
+Programming Knowledge and Source Code Access: Testers need to have programming knowledge and access to the source code to perform tests.
+
+Overemphasis on Internal Workings: Testers may focus too much on the internal workings of the software and may miss external issues.
+
+Bias in Testing: Testers may have a biased view of the software since they are familiar with its internal workings.
+
+Test Case Overhead: Redesigning code and rewriting code needs test cases to be written again.
+
+Dependency on Tester Expertise: Testers are required to have in-depth knowledge of the code and programming language as opposed to black-box testing.
+
+Inability to Detect Missing Functionalities: Missing functionalities cannot be detected as the code that exists is tested.
+
+
+2. 
+->Path Coverage
+
+Definition:
+Path Coverage is a white-box testing technique in which all possible execution paths of a program are tested at least once. It ensures that every independent path through the program is executed.
+
+Purpose:
+
+To verify that every possible path in the program works correctly.
+To detect logical errors and hidden defects.
+
+Example:
+
+if (marks >= 50)
+    System.out.println("Pass");
+else
+    System.out.println("Fail");
+
+Possible execution paths:
+
+Path 1: marks >= 50 → Prints "Pass"
+Path 2: marks < 50 → Prints "Fail"
+
+To achieve 100% path coverage, both paths must be tested.
+
+
+->Multiple Condition Coverage (MCC)
+
+Definition:
+Multiple Condition Coverage is a white-box testing technique where all possible combinations of conditions in a decision are tested. Every condition is evaluated as both True and False in every possible combination.
+
+Purpose:
+
+To ensure that each condition and every combination of conditions are tested.
+To identify defects caused by interactions between multiple conditions.
+
+Example:
+
+if (A && B)
+    System.out.println("Success");
+
+Possible combinations:
+
+Test Case	A	B	Result
+TC1	       True	True	Success
+TC2	       True	False	No Output
+TC3	       False	True	No Output
+TC4	       False	False	No Output
+
+All four combinations must be tested to achieve 100% Multiple Condition Coverage.
+
+
+
+
+
+
+
+
